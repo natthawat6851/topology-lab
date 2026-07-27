@@ -1,0 +1,7 @@
+services:
+  hub:
+    image: alpine:latest
+    container_name: hub
+    networks:
+      - star-network
+      
